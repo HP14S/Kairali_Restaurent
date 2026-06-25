@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kairali – Authentic Kerala Cuisine | Premium Heritage Restaurant Kochi</title>
+    <script>
+      // Catch and completely suppress cross-origin noise from third-party sandboxed context
+      window.addEventListener('error', function(event) {
+        if (event.message === 'Script error.' || event.message === 'Uncaught Script error.' || !event.filename) {
+          event.stopImmediatePropagation();
+          event.preventDefault();
+        }
+      }, true);
+      
+      window.onerror = function(msg, url, line, col, error) {
+        if (msg === 'Script error.' || msg === 'Uncaught Script error.' || !url) {
+          return true; // Prevent noisy reports from bubble-up
+        }
+        return false;
+      };
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+

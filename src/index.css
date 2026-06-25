@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Outfit", system-ui, sans-serif;
+  --font-cinzel: "Outfit", system-ui, sans-serif;
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-primary: #111827; /* Deep Onyx Dark Charcoal Black */
+  --color-secondary: #7A9482; /* Elegant Muted Willow Sage / Soft Forest Eucalyptus */
+  --color-cream: #FAFAF9; /* Pristine Alabaster Silk-White, completely neutral and clean */
+  --color-dark: #090D16; /* True Midnight Velvet Black */
+  --color-text-main: #374151; /* Elegant deep Slate Grey for pristine body copy */
+}
+
+/* Custom Base / Global styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAFAF9; /* matches --color-cream */
+  color: #374151; /* matches --color-text-main */
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6, .font-display, .font-serif, .font-cinzel {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+/* Custom scrollbar matching heritage luxury */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAFAF9;
+}
+::-webkit-scrollbar-thumb {
+  background: #111827;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7A9482;
+}
+
+
+

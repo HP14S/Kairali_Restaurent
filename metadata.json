@@ -1,0 +1,6 @@
+{
+  "name": "Kairali Restaurant",
+  "description": "A premium, authentic Kerala cuisine restaurant website showcasing traditional receipts, fresh ingredients, and warm hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
